@@ -1,0 +1,6 @@
+{
+  "name": "Jaya Hub",
+  "description": "Jaya Hub — a bilingual Marathi and English reselling and online store app with catalog, reseller margins, WhatsApp sharing, cart, order tracking, and inventory management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
